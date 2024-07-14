@@ -30,11 +30,11 @@ Presets may contain the following tags:
 
 Once you've decided that you want to import a preset, you need to copy the preset code into your clipboard by pressing button on the right side of code block:
 
-![](/docs/images/preset_import/copy_button.png)
+![](https://github.com/PunishXIV/Splatoon/tree/main/docs/images/preset_import/copy_button.png)
 
 Then, import your preset into the Splatoon plugin by opening it with the `/splatoon` command in-game. Proceed to `Layouts` tab and then press the `Import from clipboard` button.
 
-![](/docs/images/preset_import/ingame_import.png)
+![](https://github.com/PunishXIV/Splatoon/tree/main/docs/images/preset_import/ingame_import.png)
 
 If you did everything correctly, the preset should be added to the list on the left side. If this isn't working, please visit the [Puni.sh Discord server](https://discord.gg/Zzrcc8kmvy) for support.
 
