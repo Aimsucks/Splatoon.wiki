@@ -1,2 +1,2 @@
 [Home](Home)
-[Dawntrail EX1](Dawntrail/Extreme%20Trials/EX2%20-%20Everkeep.md)
+[[Dawntrail EX1|EX2 - Everkeep]]
